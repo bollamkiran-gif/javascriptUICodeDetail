@@ -1,0 +1,2 @@
+# javascriptUICodeDetail
+javascriptUICodeDetail
